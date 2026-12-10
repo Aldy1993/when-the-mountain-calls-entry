@@ -33,11 +33,11 @@ Or open `game/index.html` from any static server. No network request, no assets:
 ## Screenshots
 
 - `screenshots/1-start.jpg` — title, quest, and clue (seed 1)
-- `screenshots/2-play.jpg` — an ordinary encounter: a cave bat bars the way, and the choice bar is open (seed 7)
+- `screenshots/2-play.jpg` — an ordinary encounter: a cave bat bars the way, and the choice bar is open (seed 1)
 - `screenshots/3-return.jpg` — the changed pass on the way home (seed 1)
 - `screenshots/4-end.jpg` — the run's end: quest complete, score 895 (seed 1)
 
-Deterministic scenes: `game/index.html?shot=start|play|return|end&seed=N` stages each one from the real rules, so the same seed always gives the same frame. The headless autopilot sweep plays seeds 1–12 to the end: 12 wins, 0 stalls.
+Deterministic scenes: `game/index.html?shot=start|play|return|end&seed=N` stages each one from the real rules, so the same seed always gives the same frame. The headless autopilot sweep plays seeds 1–24 to the end: 24 wins, 0 deaths, 0 stalls.
 
 ## Files
 

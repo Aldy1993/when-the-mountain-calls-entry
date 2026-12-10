@@ -7,7 +7,7 @@ import { EVENT_ENGAGE, EVENT_OVER, EVENT_WIN, findPath } from './world.js';
 import { PLAYER } from './config.js';
 import { SCREEN_OVER, SCREEN_PLAY, SCREEN_TITLE } from './render.js';
 
-const PLAY_TURNS = 90;
+const PLAY_TURNS = 120; // seed 1 first engages at turn 98 (bat, region 2) inside the budget, so ?shot=play&seed=1 stages the choice bar; the steer-into-foe fallback below covers seeds that never bump one
 const RETURN_TURNS_AFTER_OBJECTIVE = 14;
 
 /** Foe tiles in this region, as "x,y" keys, so the path steers around them. */
